@@ -1,5 +1,5 @@
 summary: Perfect hash function generator
 webpage: https://www.gnu.org/software/gperf
-version: 3.1 
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-13.4-amd64/releases/download/2025.07.22/gperf-3.1-freebsd-13.4-amd64.release.tar.xz 
-bin-sha: 4761de2ff87fa6e7a0c5a624fee96596079a1f36ee9472494dcb9c339f12f09b
+version: 3.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-13.4-amd64/releases/download/2026.12.31/gperf-3.3-freebsd-13.4-amd64.release.tar.xz
+bin-sha: 3b21161625891e622a83f30c8b4a566af32b9bfb130a8d005e309eb31c2aef58

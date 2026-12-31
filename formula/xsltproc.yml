@@ -1,5 +1,5 @@
 summary: A command line tool for applying XSLT stylesheets to XML documents
-webpage: http://xmlsoft.org/XSLT
-version: 1.1.42 
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-13.4-amd64/releases/download/2025.07.22/xsltproc-1.1.42-freebsd-13.4-amd64.release.tar.xz 
-bin-sha: 796d1f892389bbaef303aabbd84f854e628c2549105ee19efbee112187a1c1be
+webpage: https://gitlab.gnome.org/GNOME/libxslt
+version: 1.1.45
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-13.4-amd64/releases/download/2026.12.31/xsltproc-1.1.45-freebsd-13.4-amd64.release.tar.xz
+bin-sha: 99ff82d174a2c624109a5af91c3e7ac0e3aee3dd6b09588af7543d48bd21986e

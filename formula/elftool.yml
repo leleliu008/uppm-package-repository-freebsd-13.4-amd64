@@ -1,0 +1,5 @@
+summary: A command-line tool to manipulate ELF files
+webpage: https://github.com/leleliu008/elftool
+version: 2026.12.31
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-13.4-amd64/releases/download/2026.12.31/elftool-2026.12.31-freebsd-13.4-amd64.release.tar.xz
+bin-sha: 6adda7cc00de662eb3a75689345b182dbab1aad5b37c2b822edc0022ae71463c
